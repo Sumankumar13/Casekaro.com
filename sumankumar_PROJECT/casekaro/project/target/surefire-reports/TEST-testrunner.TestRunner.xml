@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="testrunner.TestRunner" time="403.485" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project\target\test-classes;C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project\target\classes;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\playwright\1.37.0\playwright-1.37.0.jar;C:\Users\Suman pc\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\driver\1.37.0\driver-1.37.0.jar;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\driver-bundle\1.37.0\driver-bundle-1.37.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-java\7.12.1\cucumber-java-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-core\7.12.1\cucumber-core-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-gherkin\7.12.1\cucumber-gherkin-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.12.1\cucumber-gherkin-messages-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\tag-expressions\5.0.1\tag-expressions-5.0.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\datatable\7.12.1\datatable-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-plugin\7.12.1\cucumber-plugin-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\docstring\7.12.1\docstring-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\html-formatter\20.3.1\html-formatter-20.3.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Suman pc\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-junit\7.12.1\cucumber-junit-7.12.1.jar;C:\Users\Suman pc\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Suman pc\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Suman pc\.m2\repository\com\google\code\gson\gson\2.10\gson-2.10.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Suman pc\AppData\Local\Temp\surefire11304310492683645746\surefirebooter-20260529142654704_3.jar C:\Users\Suman pc\AppData\Local\Temp\surefire11304310492683645746 2026-05-29T14-26-53_812-jvmRun1 surefire-20260529142654704_1tmp surefire_0-20260529142654704_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project\target\test-classes;C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project\target\classes;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\playwright\1.37.0\playwright-1.37.0.jar;C:\Users\Suman pc\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\driver\1.37.0\driver-1.37.0.jar;C:\Users\Suman pc\.m2\repository\com\microsoft\playwright\driver-bundle\1.37.0\driver-bundle-1.37.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-java\7.12.1\cucumber-java-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-core\7.12.1\cucumber-core-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-gherkin\7.12.1\cucumber-gherkin-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.12.1\cucumber-gherkin-messages-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\tag-expressions\5.0.1\tag-expressions-5.0.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\datatable\7.12.1\datatable-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-plugin\7.12.1\cucumber-plugin-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\docstring\7.12.1\docstring-7.12.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\html-formatter\20.3.1\html-formatter-20.3.1.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Suman pc\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Suman pc\.m2\repository\io\cucumber\cucumber-junit\7.12.1\cucumber-junit-7.12.1.jar;C:\Users\Suman pc\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Suman pc\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Suman pc\.m2\repository\com\google\code\gson\gson\2.10\gson-2.10.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Suman pc"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Suman pc\AppData\Local\Temp\surefire11304310492683645746\surefirebooter-20260529142654704_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.17+10"/>
+    <property name="user.name" value="Suman pc"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="skipTests" value="false"/>
+    <property name="java.vendor.version" value="Temurin-17.0.17+10"/>
+    <property name="localRepository" value="C:\Users\Suman pc\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\SUMANP~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="C:\Users\Suman pc\Downloads\sumankumarGOCOMET(updated) (2)\sumankumarGOCOMET\gocomet\gocomet-project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\Suman pc\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Suman pc\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Program Files\Java\bin;C:\msys64\ucrt64\bin;C:\Users\Suman pc\Downloads\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin\bin;C:\Users\Suman pc\Downloads\apache-maven-3.9.9-bin.zip\apache-maven-3.9.9;C:\Users\Suman pc\Downloads\apache-maven-3.9.9-bin.zip\apache-maven-3.9.9;C:\Program Files\apache-maven-3.9.10\bin;C:\Program Files\Git\cmd;C:\Users\Suman pc\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin;C:\Users\Suman pc\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\msys64\ucrt64\bin;C:\Users\Suman pc\Downloads\apache-maven-3.9.9-bin.zip\apache-maven-3.9.9\bin;C:\Users\Suman pc\AppData\Local\Programs\Microsoft VS Code\bin;E:\Windsurf\bin;C:\Users\Suman pc\AppData\Local\Python\bin;C:\Users\Suman pc\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\Suman pc\AppData\Roaming\npm;c:\Users\Suman pc\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.17+10"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="POS Analyze discounted products for specific brand and model (samsung)" classname="Mobile Cover Product Search and Validation" time="137.464">
+    <system-out><![CDATA[
+Scenario: POS Analyze discounted products for specific brand and model (samsung)      &amp#27;[90m# src/test/resources/features/featurefile.feature:3&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user navigates to the Casekaro marketplace&amp#27;[0m                                &amp#27;[90m# stepdefinitions.Stepdef.the_user_navigates_to_casekaro_marketplace()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user selects the Mobile Covers category&amp#27;[0m                                    &amp#27;[90m# stepdefinitions.Stepdef.the_user_selects_mobile_covers_category()&amp#27;[0m
+Primary search locator not available: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                                  &amp#27;[90m# stepdefinitions.Stepdef.the_user_searches_for_brand_products(java.lang.String)&amp#27;[0m
+No brand elements found for: Samsung
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system should display only &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                        &amp#27;[90m# stepdefinitions.Stepdef.the_system_should_display_only_brand_products(java.lang.String)&amp#27;[0m
+No popup detected for brand link; clicking and waiting in same page.
+Primary model search locator not available after navigating to brand page: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback model search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user accesses &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand section and searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung S25"&amp#27;[0m&amp#27;[32m model&amp#27;[0m &amp#27;[90m# stepdefinitions.Stepdef.the_user_accesses_brand_section_and_searches_for_model(java.lang.String,java.lang.String)&amp#27;[0m
+Availability filter not found or not visible. Skipping click.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user expands the product availability filter&amp#27;[0m                                &amp#27;[90m# stepdefinitions.Stepdef.the_user_expands_availability_filter()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user applies the &amp#27;[0m&amp#27;[32m&amp#27;[1m"In stock"&amp#27;[0m&amp#27;[32m filter option&amp#27;[0m                                   &amp#27;[90m# stepdefinitions.Stepdef.the_user_applies_filter_option(java.lang.String)&amp#27;[0m
+No discounted products collected.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system collects product details from &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m result pages&amp#27;[0m                        &amp#27;[90m# stepdefinitions.Stepdef.the_system_collects_product_details_from_pages(java.lang.Integer)&amp#27;[0m
+Product list is empty. Skipping sort.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe system sorts the products by discounted price in ascending order&amp#27;[0m            &amp#27;[90m# stepdefinitions.Stepdef.the_system_sorts_products_by_discounted_price()&amp#27;[0m
+Product list is empty. Skipping report.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system generates a comprehensive product report&amp#27;[0m                            &amp#27;[90m# stepdefinitions.Stepdef.the_system_generates_a_comprehensive_product_report()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="POS Analyze discounted products for specific brand and model (apple)" classname="Mobile Cover Product Search and Validation" time="65.832">
+    <system-out><![CDATA[
+Scenario: POS Analyze discounted products for specific brand and model (apple)        &amp#27;[90m# src/test/resources/features/featurefile.feature:15&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user navigates to the Casekaro marketplace&amp#27;[0m                                &amp#27;[90m# stepdefinitions.Stepdef.the_user_navigates_to_casekaro_marketplace()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user selects the Mobile Covers category&amp#27;[0m                                    &amp#27;[90m# stepdefinitions.Stepdef.the_user_selects_mobile_covers_category()&amp#27;[0m
+Primary search locator not available: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                                    &amp#27;[90m# stepdefinitions.Stepdef.the_user_searches_for_brand_products(java.lang.String)&amp#27;[0m
+No brand elements found for: Apple
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system should display only &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                          &amp#27;[90m# stepdefinitions.Stepdef.the_system_should_display_only_brand_products(java.lang.String)&amp#27;[0m
+Brand not found on page: Apple
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user accesses &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand section and searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"iPhone 16 Pro"&amp#27;[0m&amp#27;[32m model&amp#27;[0m &amp#27;[90m# stepdefinitions.Stepdef.the_user_accesses_brand_section_and_searches_for_model(java.lang.String,java.lang.String)&amp#27;[0m
+Availability filter not found or not visible. Skipping click.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user expands the product availability filter&amp#27;[0m                                &amp#27;[90m# stepdefinitions.Stepdef.the_user_expands_availability_filter()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user applies the &amp#27;[0m&amp#27;[32m&amp#27;[1m"In stock"&amp#27;[0m&amp#27;[32m filter option&amp#27;[0m                                   &amp#27;[90m# stepdefinitions.Stepdef.the_user_applies_filter_option(java.lang.String)&amp#27;[0m
+No discounted products collected.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system collects product details from &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m result pages&amp#27;[0m                        &amp#27;[90m# stepdefinitions.Stepdef.the_system_collects_product_details_from_pages(java.lang.Integer)&amp#27;[0m
+Product list is empty. Skipping sort.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe system sorts the products by discounted price in ascending order&amp#27;[0m            &amp#27;[90m# stepdefinitions.Stepdef.the_system_sorts_products_by_discounted_price()&amp#27;[0m
+Product list is empty. Skipping report.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system generates a comprehensive product report&amp#27;[0m                            &amp#27;[90m# stepdefinitions.Stepdef.the_system_generates_a_comprehensive_product_report()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="POS Analyze discounted products for specific brand and model (Samsung -  brand name)" classname="Mobile Cover Product Search and Validation" time="132.666">
+    <system-out><![CDATA[
+Scenario: POS Analyze discounted products for specific brand and model (Samsung -  brand name) &amp#27;[90m# src/test/resources/features/featurefile.feature:27&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user navigates to the Casekaro marketplace&amp#27;[0m                                         &amp#27;[90m# stepdefinitions.Stepdef.the_user_navigates_to_casekaro_marketplace()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user selects the Mobile Covers category&amp#27;[0m                                             &amp#27;[90m# stepdefinitions.Stepdef.the_user_selects_mobile_covers_category()&amp#27;[0m
+Primary search locator not available: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                                           &amp#27;[90m# stepdefinitions.Stepdef.the_user_searches_for_brand_products(java.lang.String)&amp#27;[0m
+No brand elements found for: Samsung
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system should display only &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                                 &amp#27;[90m# stepdefinitions.Stepdef.the_system_should_display_only_brand_products(java.lang.String)&amp#27;[0m
+No popup detected for brand link; clicking and waiting in same page.
+Primary model search locator not available after navigating to brand page: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback model search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user accesses &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung"&amp#27;[0m&amp#27;[32m brand section and searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Samsung S25 Plus"&amp#27;[0m&amp#27;[32m model&amp#27;[0m     &amp#27;[90m# stepdefinitions.Stepdef.the_user_accesses_brand_section_and_searches_for_model(java.lang.String,java.lang.String)&amp#27;[0m
+Availability filter not found or not visible. Skipping click.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user expands the product availability filter&amp#27;[0m                                         &amp#27;[90m# stepdefinitions.Stepdef.the_user_expands_availability_filter()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user applies the &amp#27;[0m&amp#27;[32m&amp#27;[1m"In stock"&amp#27;[0m&amp#27;[32m filter option&amp#27;[0m                                            &amp#27;[90m# stepdefinitions.Stepdef.the_user_applies_filter_option(java.lang.String)&amp#27;[0m
+No discounted products collected.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system collects product details from &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m result pages&amp#27;[0m                                 &amp#27;[90m# stepdefinitions.Stepdef.the_system_collects_product_details_from_pages(java.lang.Integer)&amp#27;[0m
+Product list is empty. Skipping sort.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe system sorts the products by discounted price in ascending order&amp#27;[0m                     &amp#27;[90m# stepdefinitions.Stepdef.the_system_sorts_products_by_discounted_price()&amp#27;[0m
+Product list is empty. Skipping report.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system generates a comprehensive product report&amp#27;[0m                                     &amp#27;[90m# stepdefinitions.Stepdef.the_system_generates_a_comprehensive_product_report()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="POS Analyze discounted products for specific brand and model (apple - (6) pages)" classname="Mobile Cover Product Search and Validation" time="66.813">
+    <system-out><![CDATA[
+Scenario: POS Analyze discounted products for specific brand and model (apple - (6) pages) &amp#27;[90m# src/test/resources/features/featurefile.feature:39&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user navigates to the Casekaro marketplace&amp#27;[0m                                     &amp#27;[90m# stepdefinitions.Stepdef.the_user_navigates_to_casekaro_marketplace()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user selects the Mobile Covers category&amp#27;[0m                                         &amp#27;[90m# stepdefinitions.Stepdef.the_user_selects_mobile_covers_category()&amp#27;[0m
+Primary search locator not available: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("xpath=//*[@id=\"search-bar-cover-page\"]") to be visible
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:618:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:103:103)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+Fallback search attempt failed: Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for locator("input[type='search'], input[name='q'], input[type='text']").first()
+  locator resolved to <input name="q" value="" type="search" role="combobox" …/>
+attempting click action
+  waiting for element to be visible, enabled and stable
+    element is not visible - waiting...
+============================================================
+    at ProgressController.run (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\progress.js:88:26)
+    at Frame.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\frames.js:995:23)
+    at FrameDispatcher.click (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\frameDispatcher.js:154:30)
+    at DispatcherConnection.dispatch (C:\Users\SUMANP~1\AppData\Local\Temp\playwright-java-14773342347409070225\package\lib\server\dispatchers\dispatcher.js:313:46)
+}
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                                         &amp#27;[90m# stepdefinitions.Stepdef.the_user_searches_for_brand_products(java.lang.String)&amp#27;[0m
+No brand elements found for: Apple
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system should display only &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand products&amp#27;[0m                               &amp#27;[90m# stepdefinitions.Stepdef.the_system_should_display_only_brand_products(java.lang.String)&amp#27;[0m
+Brand not found on page: Apple
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user accesses &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand section and searches for &amp#27;[0m&amp#27;[32m&amp#27;[1m"iPhone 16 Pro"&amp#27;[0m&amp#27;[32m model&amp#27;[0m      &amp#27;[90m# stepdefinitions.Stepdef.the_user_accesses_brand_section_and_searches_for_model(java.lang.String,java.lang.String)&amp#27;[0m
+Availability filter not found or not visible. Skipping click.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user expands the product availability filter&amp#27;[0m                                     &amp#27;[90m# stepdefinitions.Stepdef.the_user_expands_availability_filter()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user applies the &amp#27;[0m&amp#27;[32m&amp#27;[1m"In stock"&amp#27;[0m&amp#27;[32m filter option&amp#27;[0m                                        &amp#27;[90m# stepdefinitions.Stepdef.the_user_applies_filter_option(java.lang.String)&amp#27;[0m
+No discounted products collected.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system collects product details from &amp#27;[0m&amp#27;[32m&amp#27;[1m6&amp#27;[0m&amp#27;[32m result pages&amp#27;[0m                             &amp#27;[90m# stepdefinitions.Stepdef.the_system_collects_product_details_from_pages(java.lang.Integer)&amp#27;[0m
+Product list is empty. Skipping sort.
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe system sorts the products by discounted price in ascending order&amp#27;[0m                 &amp#27;[90m# stepdefinitions.Stepdef.the_system_sorts_products_by_discounted_price()&amp#27;[0m
+Product list is empty. Skipping report.
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe system generates a comprehensive product report&amp#27;[0m                                 &amp#27;[90m# stepdefinitions.Stepdef.the_system_generates_a_comprehensive_product_report()&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>
